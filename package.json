@@ -7,7 +7,7 @@
   "author": "sui",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Suntory-N-Water/claude-code-changelog-viewer.git"
+    "url": "git+https://github.com/suise-dev/claude-code-changelog-viewer.git"
   },
   "license": "MIT",
   "engines": {

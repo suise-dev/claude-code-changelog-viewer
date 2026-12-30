@@ -2,8 +2,7 @@ import { workerLogger } from '../../logger';
 import { createGitHubHeaders } from './github-headers';
 import type { ChangelogInferenceSkipReporterPort } from '../../usecases/changelog-inference-workflow';
 
-const ISSUE_URL =
-  'https://api.github.com/repos/Suntory-N-Water/claude-code-changelog-viewer/issues';
+const ISSUE_URL = 'https://api.github.com/repos/suise-dev/claude-code-changelog-viewer/issues';
 
 const logger = workerLogger('infrastructure.github.changelog-inference-skip-reporter');
 

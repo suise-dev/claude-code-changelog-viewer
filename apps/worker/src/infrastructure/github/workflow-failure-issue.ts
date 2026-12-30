@@ -5,7 +5,7 @@ import { createGitHubHeaders } from './github-headers';
 const logger = workerLogger('infrastructure.github.workflow-failure-issue');
 
 const FAILURE_ISSUE_URL =
-  'https://api.github.com/repos/Suntory-N-Water/claude-code-changelog-viewer/issues';
+  'https://api.github.com/repos/suise-dev/claude-code-changelog-viewer/issues';
 
 type GitHubIssueListItem = {
   readonly number: number;
